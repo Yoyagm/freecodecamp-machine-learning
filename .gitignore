@@ -1,0 +1,21 @@
+# Entorno local
+.venv/
+
+# Datos descargados por los notebooks
+cats_and_dogs/
+cats_and_dogs.zip
+book-crossings.zip
+BX-*.csv
+insurance.csv
+*.tsv
+
+# Scripts auxiliares usados para montar y ejecutar los notebooks en local
+build_*.py
+show_out.py
+catdog_run.log
+boilerplates/
+
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+__MACOSX/
